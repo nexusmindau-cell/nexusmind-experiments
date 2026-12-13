@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1020"><title>One Line &#183; NexusMind Experiments</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJOZXh1c01pbmQgc3ltYm9sIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibm1HcmFkIiB4MT0iMCIgeTE9IjEiIHgyPSIxIiB5Mj0iMCI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzM4ODJGNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iIzAwRTZEMyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMEI3RDkiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgyIDE0Nykgc2NhbGUoMS43NSkiPgogICAgPHBhdGggZD0iTTE0IDkxIEw1NyAyNCBRNjQgMTMgNzMgMjUgTDExMSA3NiBRMTE3IDg0IDEyNSA3NCBMMTU4IDI0IEwxODUgMjQgTDEzNyA5NiBRMTI3IDExMSAxMTMgOTYgTDY4IDM5IEwzOCA5MSBaIiBmaWxsPSJ1cmwoI25tR3JhZCkiLz4KICA8L2c+Cjwvc3ZnPgo=">
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--teal:#00e6d3;--ink:#0b1020;--blue:#3882f6;--text:#f2f6fb;--gray:#94a3b8;--line:#25324a;--display:Sora,Inter,"Segoe UI",Arial,sans-serif}
+html{background:var(--ink)}body{margin:0;color:var(--text);font:16px Inter,"Segoe UI",Arial,sans-serif;min-height:100svh;background:radial-gradient(ellipse at 70% 40%,#13234999,transparent 58%),radial-gradient(ellipse at 0% 98%,#08303b66,transparent 50%);-webkit-tap-highlight-color:transparent}
+button,a{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation}button{background:none;border:none;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;transition:background .16s,border-color .16s,transform .13s}button:active{transform:scale(.97)}button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:4px}button:hover,.social a:hover{background:#20304b}button:disabled{opacity:.5;pointer-events:none}
+svg{display:block}button svg,.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.outer{max-width:1190px;margin:auto;padding:0 44px;min-height:100svh;display:flex;flex-direction:column}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between}
+header{height:92px;border-bottom:1px solid #253149;flex:none}
+.brand{display:flex;align-items:center;gap:16px}.brand>svg{width:181px;height:auto;margin-left:-7px;margin-right:-18px}
+.brand span{border-left:1px solid #38506b;padding:3px 0 3px 19px;font-size:14px;color:#b1c0d7;letter-spacing:.03em}
+.utilities{display:flex;gap:10px}.utility{font-size:14px;border:1px solid #30405d;height:42px;padding:0 16px;border-radius:22px}.utility.round{width:42px;padding:0}
+main{width:100%;margin:auto;display:grid;grid-template-columns: minmax(290px, .75fr) minmax(440px,1.25fr);align-items:center;gap:clamp(35px,6.5vw,110px);padding:44px 0}
+.intro{max-width:380px}.eyebrow,.tiny{font:600 11px/1.3 "Consolas",monospace;text-transform:uppercase;letter-spacing:.15em;color:var(--teal);display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:'';width:25px;height:2px;background:var(--teal)}
+h1,h2,h3,p{margin:0}h1{font:700 clamp(52px,6.3vw,82px)/1.08 var(--display);letter-spacing:-.06em;margin:15px 0}h1 span{color:var(--teal)}
+.intro p{font-size:clamp(16px,1.48vw,19px);line-height:1.58;color:#b7c5dc;max-width:330px}
+.list{display:grid;gap:10px;margin-top:38px}
+.level{position:relative;display:flex;justify-content:flex-start;text-align:left;border-radius:16px;background:#111a2e;border:1px solid var(--line);padding:15px 19px;gap:16px;min-width:0}
+.level>svg{width:29px;height:29px;stroke-width:1.55;color:#9eb3d5}
+.level b{display:block;font:600 17px/1.25 var(--display);letter-spacing:-.02em}
+.level small{display:block;color:#9daec6;font-size:12px;margin-top:3px;font-weight:500}
+.level[aria-pressed=true]{border-color:#00bfb9;background:linear-gradient(110deg,#09343f,#0e2133);box-shadow:0 0 25px #00e6d30b}
+.level[aria-pressed=true]>svg,.level[aria-pressed=true] small{color:var(--teal)}
+.level .badge{margin-left:auto;color:#8398b7}.level .badge svg{width:17px}
+.level.done .badge,.level[aria-pressed=true] .badge{color:var(--teal)}
+.panel{position:relative;background:linear-gradient(160deg,#152342,#101b32 44%,#101930);border:1px solid #304469;box-shadow:0 24px 70px #0003,inset 0 1px 0 #ffffff08;border-radius:28px;overflow:hidden;isolation:isolate}
+.panel:before{position:absolute;content:'';inset:0 0 82px;background:radial-gradient(#93bbff29 .95px,transparent 1.15px) center / 20px 20px;mask-image:linear-gradient(transparent,#000 22%,#000 85%,transparent);pointer-events:none;z-index:-1}
+.stats{padding:24px 28px 0;color:#c1cee4;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums}
+.meter,.time{display:flex;gap:10px;align-items:center}.time svg{color:#92a9cb;width:17px}.time{gap:7px}.meter i{width:72px;height:5px;border-radius:6px;overflow:hidden;background:#354565}.meter em{display:block;width:0;height:100%;background:var(--teal);transition:width .18s}
+#board{width:100%;aspect-ratio:420/330;max-height: min(52svh,495px);min-height:310px;touch-action:none;user-select:none;cursor:crosshair;-webkit-user-select:none;overflow:visible}
+#board text{font:700 15px var(--display);fill:white;text-anchor:middle;dominant-baseline:central}
+.track,.used,.live,.guide{fill:none;stroke:#e2edff;stroke-width:5.2;stroke-linecap:round;stroke-linejoin:round}
+.used,.live{stroke:var(--teal);filter:drop-shadow(0 0 5px #00e6d385)}.guide{stroke:#58adff;stroke-width:7;stroke-dasharray:3 10;animation:run 1s linear infinite}
+@keyframes run{to{stroke-dashoffset:-26}}.halo{fill:#287eff22;stroke:#619aff4f;stroke-width:1}.dot{fill:#236ce2;stroke:#9bc5ff;stroke-width:1.2}
+.visited .dot{fill:#037e7a;stroke:var(--teal)}.visited .halo{fill:#00e6d325;stroke:#00e6d360}
+.hot .dot{fill:#00e6d3;stroke:white}.hot text{fill:#0b1020!important}.hot .halo{fill:#00e6d341;stroke:#00e6d3;animation:pulse 1.4s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.3}to{opacity:1}}
+#tip{font-weight:500;line-height:1.36;min-height:45px;padding:0 12px 21px;display:flex;align-items:center;justify-content:center;text-align:center;color:#c9d7ee;font-size:15px}
+#tip.good{color:var(--teal)}#tip.bad{color:#ffcb98}
+.actions{padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #273857;background:#0f182d}
+.actions button,.dialogBtn{height:46px;padding:0 20px;font-size:15px;border-radius:13px;border:1px solid #344661}
+.actions #hint{border-color:transparent;color:#c7d6ef;padding:0 8px}#hint svg{color:#8cbaff}
+button.primary{color:#051b25;background:var(--teal);border-color:transparent}button.primary:hover{background:#71f6e8}
+footer{padding:20px 0 25px;border-top:1px solid var(--line);color:#92a5c4;font-size:13px;gap:14px}
+.social{display:flex;gap:16px}.social a{display:flex;align-items:center;border-radius:6px;padding:4px;color:#adbed8;text-decoration:none}
+.social a svg{width:18px;height:18px}.suggest{font-size:13px;padding:6px 0;gap:6px;color:#b9c9e2}.suggest svg{width:15px}.suggest:hover{background:transparent;color:var(--teal)}
+dialog{background:#111c32;color:var(--text);width:min(420px,92vw);border:1px solid #38496b;padding:30px;border-radius:24px;box-shadow:0 30px 110px #0008}dialog::backdrop{background:#040818c9;backdrop-filter:blur(7px)}dialog h2{font:650 29px var(--display);letter-spacing:-.04em;margin:14px 0}dialog p,dialog li{font-size:15px;line-height:1.55;color:#c5d0e3}dialog li+li{margin-top:12px}dialog ol{padding-left:22px}dialog li::marker{color:var(--teal)}dialog .dialogBtn{margin-top:22px;width:100%}dialog .x{position:absolute;right:17px;top:15px;width:36px;height:36px;border-radius:50%}dialog .social{margin-top:16px;justify-content:space-evenly}dialog .social a{padding:12px;background:#1f3150}.result{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}.result i{color:var(--teal);font-style:normal}.result small{color:#aabed9}
+@media(min-width:851px) and (max-height:820px){header{height:72px}main{padding:24px 0;max-width:1020px}.list{margin-top:25px}.level{padding:12px 16px}footer{padding:13px 0}.stats{padding-top:19px}.actions{padding:13px 22px}#board{max-height:48svh}h1{font-size:64px}}
+@media(max-width:850px){
+.outer{max-width:590px;padding:0 18px}header{height:68px}.brand span,.utility span,.eyebrow,.level .badge,footer>span{display:none}.brand>svg{width:154px}
+.utility,.utility.round{height:39px;width:39px;padding:0}
+main{padding:20px 0;display:block;margin:auto}.intro{max-width:none}h1{font-size:43px;margin:0 0 6px}.intro p{font-size:15px;max-width:none;line-height:1.45}
+.list{display:flex;gap:7px;margin:19px 0 12px}.level{padding:12px 0;border-radius:12px;gap:7px;flex:1;justify-content:center}.level b{font-size:14px}.level small,.level .suffix{display:none}.level>svg{height:21px;width:21px}.level.done:after{content:'';position:absolute;right:6px;top:6px;width:5px;height:5px;border-radius:50%;background:var(--teal)}
+.panel{border-radius:22px}.stats{padding:18px 18px 0;font-size:13px}.meter i{width:51px}#board{min-height:0;max-height:39svh;height:auto}#tip{font-size:14px;padding:0 7px 15px;min-height:38px}
+.actions{padding:13px 14px}.actions button{height:43px;font-size:14px;padding:0 16px}.actions #hint{padding:0 5px}footer{padding:12px 0 16px}.social{gap:8px}.suggest{font-size:12px}
+}
+@media(max-width:850px) and (max-height:725px){header{height:54px}main{padding:10px 0}h1{font-size:33px}.intro p{font-size:14px}.list{margin:10px 0}.level{padding:9px 0}#board{max-height:36svh}.actions{padding:9px 14px}.stats{padding-top:13px}#tip{padding-bottom:10px;min-height:31px}footer{padding:9px 0}}
+@media(max-width:370px){.outer{padding:0 11px}.level b{font-size:13px}.level{gap:4px}.actions button{padding:0 10px}.social{gap:4px}}
+@media(orientation:landscape) and (max-height:520px){header,footer,.intro h1,.intro p{display:none}.outer{padding:0 12px;max-width:none}main{display:grid;grid-template-columns:135px 1fr;gap:12px;padding:6px 0}.list{display:grid;gap:10px}.level{padding:10px 0}.stats{padding-top:8px}#board{min-height:0;max-height:calc(100svh - 126px)}#tip{min-height:25px;padding:0 0 4px}.actions{padding:5px 12px}.actions button{height:36px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<div class="outer">
+<header><div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" width="700" height="200" role="img" aria-label="NexusMind horizontal logo for dark backgrounds">
+  <defs>
+    <linearGradient id="nmGradHD" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#3882F6"/>
+      <stop offset=".55" stop-color="#00E6D3"/>
+      <stop offset="1" stop-color="#00B7D9"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(21.3 61.9) scale(0.62)">
+    <path d="M14 91 L57 24 Q64 13 73 25 L111 76 Q117 84 125 74 L158 24 L185 24 L137 96 Q127 111 113 96 L68 39 L38 91 Z" fill="url(#nmGradHD)"/>
+  </g>
+  <text x="172" y="124" font-family="Sora, Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="500" letter-spacing="-1.5" fill="#F2F6FB">NexusMind</text>
+</svg>
+<span>Experiments</span></div><div class="utilities"><button id="sound" class="utility round" aria-label="Enable sound"></button><button class="utility" id="help" aria-label="How to play"></button></div></header>
+<main><section class="intro"><div class="eyebrow">Experiment 01</div><h1>One Line<span>.</span></h1><p>Trace every line in one stroke. No lifting, no retracing.</p><nav class="list" aria-label="Choose a puzzle"></nav></section>
+<section class="panel" aria-label="Puzzle board">
+<div class="row stats"><div class="meter"><i><em></em></i><span id="score"></span></div><div class="time"><span id="clockIcon"></span><span id="time">00:00</span></div></div>
+<svg id="board" viewBox="0 0 420 330" role="application" aria-label="One line puzzle. Drag from a blue dot to trace the lines."></svg>
+<div id="tip" role="status" aria-live="polite"></div>
+<div class="actions"><button id="hint"></button><button id="action"></button></div>
+</section></main>
+<footer><button id="suggest" class="suggest">Suggest a puzzle</button><span>Made by NexusMind</span><div id="networks" class="social"></div></footer>
+</div>
+<dialog id="modal" aria-labelledby="modalTitle"><button class="x" aria-label="Close"></button><div id="content"></div></dialog>
+<script>
+'use strict';
+const $=s=>document.querySelector(s),board=$('#board'),tip=$('#tip'),modal=$('#modal');
+const icons={
+cup:'M3 6h14v8a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6zM17 8h1a4 4 0 0 1 0 8h-1M7 2v1m5-1v1',
+home:'M2 11L12 2l10 9M5 9v12h14V9M5 9h14M5 21L19 9M5 9l14 12',
+city:'M2 21V10h6v11M8 21V3h8v18m0-14h6v14H2M11 7h2m-2 4h2m-2 4h2',
+clock:'M21 13a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 8v5l3 2M10 1h4',
+help:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1-1.5 2.4m0 3v.1',
+off:'M3 9h4l5-4v14l-5-4H3zM17 10l5 5m0-5-5 5',
+on:'M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14',
+hint:'M9 18h6M10 21h4M9 15c0-2-4-3-4-7a7 7 0 1 1 14 0c0 4-4 5-4 7',
+retry:'M3 4v6h6M3 10a9 9 0 1 1 1 7',
+next:'M4 12h16m-6-6 6 6-6 6',chev:'M9 6l6 6-6 6',check:'M4 12l5 5L20 6',close:'M6 6l12 12M6 18L18 6',out:'M6 18 18 6M7 6h11v11',
+ig:'M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0m1.1-5v.1',
+fb:'M14 22v-9h3l.6-3.5H14V7.6Q14 6 16 6h2V2.6c-4-.8-8-.6-8 4.7v2.2H7V13h3v9z',
+yt:'M6 5h12q4 0 4 4v6q0 4-4 4H6q-4 0-4-4V9q0-4 4-4m4 4 5 3-5 3z',twitter:'M3 3h5l13 18h-5zM20 3l-6.7 7.6M10.7 13.4 4 21'
+};
+function icon(k){return '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[k]+'"/></svg>'}
+const accounts=[['ig','Instagram','https://www.instagram.com/nexusmind.au/'],['yt','YouTube','https://www.youtube.com/channel/UCipb652FXxJdK_i-Gy2RDow'],['twitter','X','https://x.com/NexusMindAU'],['fb','Facebook','https://www.facebook.com/profile.php?id=61596741966495']];
+const links=accounts.map(([k,n,h])=>'<a target="_blank" rel="noopener noreferrer" aria-label="'+n+'" title="'+n+'" href="'+h+'">'+icon(k)+'</a>').join('');
+$('#networks').innerHTML=links;$('#clockIcon').innerHTML=icon('clock');$('#help').innerHTML=icon('help')+'<span>How to play</span>';$('.x').innerHTML=icon('close');$('#suggest').innerHTML+=icon('out');
+const cupBack='M276 110V86Q276 78 268 78H69Q61 78 61 86V180C61 239 100 278 168 278';
+const cupHandle='M276 110H306C381 110 381 205 306 205H276';
+const cupFront='M168 278C231 278 268 252 276 205';
+const scenes=[
+{title:'Coffee',extra:' cup',name:'cup',difficulty:'Easy',p:[[276,110],[168,278],[276,205]],edges:[[0,1,cupBack],[1,2,cupFront],[0,2],[0,2,cupHandle]],
+art:'<path d="'+cupBack+' C231 278 268 252 276 205V110Z" fill="url(#glass)"/><g fill="none" stroke="url(#vapour)" stroke-width="4" stroke-linecap="round"><path d="M129 59c-12-15 12-18 1-33"/><path d="M168 56c-17-20 15-24 0-46"/><path d="M207 59c-12-15 12-18 1-33"/></g>'},
+{title:'House',extra:'',name:'home',difficulty:'Medium',p:[[113,280],[113,108],[210,31],[307,108],[307,280],[210,194]],edges:[[0,1],[1,2],[2,3],[3,4],[4,0],[1,3],[0,5],[5,3],[4,5],[5,1]],art:'<path d="M113 280V108L210 31L307 108V280Z" fill="url(#glass)"/>'},
+{title:'City',extra:' streets',name:'city',difficulty:'Hard',p:Array.from({length:12},(_,i)=>[51+106*(i%4),59+106*Math.floor(i/4)]),edges:[[0,1],[1,2],[2,3],[4,5],[5,6],[6,7],[8,9],[9,10],[10,11],[0,4],[1,5],[2,6],[3,7],[4,8],[5,9],[6,10],[7,11],[4,1],[7,10]],art:'<path d="M51 59h318v212H51z" fill="url(#glass)"/>'}
+];
+const defs='<defs><linearGradient id="glass" x2="0.35" y2="1"><stop stop-color="#3882f6" stop-opacity=".16"/><stop offset="1" stop-color="#3882f6" stop-opacity=".025"/></linearGradient><linearGradient id="vapour" x2="0" y2="1"><stop stop-color="#72dcd9" stop-opacity=".06"/><stop offset="1" stop-color="#6fdbed" stop-opacity=".65"/></linearGradient></defs>';
+let idx=0,L,edges,mode,at,used,visited,active,held,offTrack,wrongDir,started,elapsed,hints,beeps=false,audio,outcome;
+let best=[null,null,null];
+try{const prior=JSON.parse(localStorage.getItem('nm-one-line-1'));if(Array.isArray(prior)&&prior.length===3&&prior.every(v=>v===null||Number.isFinite(v)))best=prior}catch{}
+function tone(f=430,d=.1,delay=0){
+ if(!beeps)return;
+ try{audio??=new AudioContext();if(audio.state==='suspended')audio.resume();const o=audio.createOscillator(),v=audio.createGain(),t=audio.currentTime+delay;o.type='sine';o.frequency.value=f;v.gain.setValueAtTime(.001,t);v.gain.exponentialRampToValueAtTime(.085,t+.012);v.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(v);v.connect(audio.destination);o.start(t);o.stop(t+d+.03)}catch{}
+}
+function soundUI(){let s=$('#sound');s.innerHTML=icon(beeps?'on':'off');s.setAttribute('aria-label',beeps?'Mute sound':'Enable sound');s.title=s.getAttribute('aria-label')}
+$('#sound').onclick=()=>{beeps=!beeps;soundUI();tone()};soundUI();
+function fmt(ms){const n=Math.floor(ms/1000);return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+setInterval(()=>{if(mode==='draw')$('#time').textContent=fmt(performance.now()-started)},200);
+function nav(){
+ $('.list').innerHTML=scenes.map((s,i)=>'<button class="level '+(best[i]!=null?'done':'')+'" aria-pressed="'+(i===idx)+'" aria-label="'+s.title+s.extra+', '+s.difficulty+(best[i]!=null?', solved':'')+'">'+icon(s.name)+'<span><b>'+s.title+'<span class="suffix">'+s.extra+'</span></b><small>'+s.difficulty+'</small></span><span class="badge">'+icon(best[i]!=null?'check':'chev')+'</span></button>').join('');
+ document.querySelectorAll('.level').forEach((el,i)=>el.onclick=()=>{if(mode!=='draw')loadLevel(i)})
+}
+function tell(msg,status=''){tip.textContent=msg;tip.className=status}
+function stats(){$('#score').textContent=used.size+' / '+edges.length+' lines';$('.meter em').style.width=(used.size/edges.length*100)+'%'}
+function buttons(){
+ const h=$('#hint'),a=$('#action');a.className=['won','lost'].includes(mode)?'primary':'';
+ h.disabled=mode==='draw';h.innerHTML=mode==='won'?icon('retry')+'Replay':icon('hint')+'Hint';
+ a.innerHTML=mode==='won'?(outcome<0?'Results':'Next puzzle')+icon('next'):mode==='lost'?icon('retry')+'Try again':icon('retry')+'Restart';
+ a.disabled=mode==='draw'
+}
+function loadLevel(i){
+ idx=i;L=scenes[i];held=null;at=-1;used=new Set();visited=new Set();active=null;mode='ready';elapsed=0;hints=false;offTrack=wrongDir=0;
+ const r=i===0?16:i===1?10:9;
+ board.innerHTML=defs+L.art+L.edges.map(([a,b,d],j)=>'<path class="track" id="e'+j+'" d="'+(d||'M'+L.p[a]+'L'+L.p[b])+'"/>').join('')+'<path class="guide"/><path class="live"/>'+L.p.map(([x,y],j)=>'<g id="v'+j+'" transform="translate('+x+' '+y+')"><circle class="halo" r="'+(r+5)+'"/><circle class="dot" r="'+r+'"/>'+(i?'':'<text y=".25">'+'ABC'[j]+'</text>')+'</g>').join('');
+ edges=L.edges.map(([a,b],j)=>{const el=$('#e'+j),len=el.getTotalLength(),n=Math.ceil(len/2);return {a,b,j,el,len,n,pts:Array.from({length:n+1},(_,k)=>{let pt=el.getPointAtLength(k*len/n);return [pt.x,pt.y]})}});
+ $('#time').textContent='00:00';tell(idx?'Start at any dot and trace every line.':'Which start is impossible? A, B or C?');nav();stats();buttons()
+}
+const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+const choices=(node,taken)=>edges.filter(e=>!taken.has(e.j)&&(node===e.a||node===e.b));
+function other(e,node){return node===e.a?e.b:e.a}
+function hintStart(){
+ const first=L.p.findIndex((p,i)=>choices(i,new Set()).length%2===1);return first<0?0:first
+}
+function safeNext(node){
+ for(let e of choices(node,used)){
+  let seen=new Set(used);seen.add(e.j);
+  let todo=[other(e,node)];while(todo.length){let v=todo.pop();for(let x of choices(v,seen)){seen.add(x.j);todo.push(other(x,v))}}
+  if(seen.size===edges.length)return e
+ }
+}
+function guide(){
+ const g=$('.guide');g.removeAttribute('d');
+ if(!hints)return;
+ const e=safeNext(at);if(!e)return;let p=at===e.a?e.pts:[...e.pts].reverse();g.setAttribute('d','M'+p.join('L'))
+}
+function fail(msg){
+ if(mode!=='draw')return;
+ mode='lost';held=null;$('#time').textContent=fmt(performance.now()-started);$('.guide').removeAttribute('d');tell(msg,'bad');buttons();tone(190,.16);tone(145,.2,.11)
+}
+function win(){
+ mode='won';elapsed=Math.round(performance.now()-started);held=null;$('#time').textContent=fmt(elapsed);$('.guide').removeAttribute('d');
+ best[idx]=Math.min(best[idx]??Infinity,elapsed);
+ try{localStorage.setItem('nm-one-line-1',JSON.stringify(best))}catch{}
+ outcome=idx<2?idx+1:best.findIndex(v=>v===null);
+ tell(idx===0?'Solved! Only B is impossible.':idx===1?'House complete. Every line traced once.':'City complete. Every street covered.','good');nav();buttons();[523,659,784,1046].forEach((f,i)=>tone(f,.28,.09*i))
+}
+function light(node){visited.add(node);L.p.forEach((v,i)=>$('#v'+i).setAttribute('class',i===node?'hot':visited.has(i)?'visited':''))}
+function start(i){
+ started=performance.now();at=i;mode='draw';light(at);tell('Keep going without lifting.');buttons();tone(360);guide()
+}
+function finishEdge(e){
+ e.el.setAttribute('class','track used');used.add(e.j);at=other(e,at);active=null;wrongDir=offTrack=0;$('.live').removeAttribute('d');light(at);stats();
+ if(used.size===edges.length)return win();
+ if(choices(at,used).length===0)return fail('Dead end. Try a different route.');
+ guide();tone(370+30*used.size);tell(used.size===edges.length-1?'One line left.':'Keep going without lifting.')
+}
+const samples=(e,k)=>e.pts[at===e.a?k:e.n-k];
+function nearest(e,p,lo,hi){
+ let k=lo,d=Infinity;for(let i=lo;i<=hi;i++){let s=dist(samples(e,i),p);if(s<d){d=s;k=i}}return {e,d,k}
+}
+function advance(p){
+ if(mode!=='draw')return;
+ if(!active){
+  if(dist(p,L.p[at])<26)return;
+  const opts=choices(at,used).map(e=>nearest(e,p,0,Math.min(e.n,27))).sort((a,b)=>a.d-b.d);
+  const c=opts[0];if(!c||c.d>23||c.k<5){
+    if(dist(p,L.p[at])>34)fail('Stay on an unused line.');return
+  }
+  if(opts.length>1&&opts[1].d-c.d<2&&dist(p,L.p[at])<32)return;
+  active={e:c.e,k:0};$('.guide').removeAttribute('d')
+ }
+ const {e,k}=active,m=nearest(e,p,Math.max(0,k-23),Math.min(e.n,k+22));
+ if(m.d>26){if(++offTrack>=3||m.d>39)fail('Off the line. Give it another go.');return}
+ offTrack=0;
+ if(k-m.k>11){if(++wrongDir>=2)fail('No tracing backwards. Try again.');return}
+ wrongDir=0;active.k=Math.max(k,m.k);
+ if(e.n-active.k<=11&&dist(p,L.p[other(e,at)])<23)return finishEdge(e);
+ let len=e.len*active.k/e.n,el=$('.live');el.setAttribute('d',e.el.getAttribute('d'));el.setAttribute('stroke-dasharray',at===e.a?len+' '+(e.len+2):'0 '+(e.len-len)+' '+e.len)
+}
+function pos(ev){let pt=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(board.getScreenCTM().inverse());return [pt.x,pt.y]}
+let last;
+function motion(ev){
+ if(mode!=='draw'||ev.pointerId!==held)return;
+ const p=pos(ev),n=Math.max(1,Math.ceil(dist(last,p)/4));for(let i=1;i<=n&&mode==='draw';i++)advance([last[0]+(p[0]-last[0])*i/n,last[1]+(p[1]-last[1])*i/n]);last=p
+}
+board.onpointerdown=ev=>{
+ if(!ev.isPrimary||ev.button!==0||mode==='draw'||mode==='won')return;
+ ev.preventDefault();const p=pos(ev),ds=L.p.map(v=>dist(v,p)),i=ds.indexOf(Math.min(...ds));
+ if(ds[i]>Math.min(39,Math.max(25,23/board.getScreenCTM().a))){tell('Start on a blue dot, then drag.');return}
+ if(mode==='lost')loadLevel(idx);
+ last=p;held=ev.pointerId;board.setPointerCapture(held);start(i)
+};
+board.onpointermove=ev=>{if(held!==ev.pointerId)return;const batch=ev.getCoalescedEvents?.()||[];if(batch.length)batch.forEach(motion);else motion(ev)};
+board.onpointerup=ev=>{if(held!==ev.pointerId)return;motion(ev);if(mode!=='draw')return;
+ if(!used.size&&(!active||active.k<9)){loadLevel(idx);tell('Hold the dot and drag along a line.');return} fail('Finger lifted. Keep one continuous stroke.')};
+board.onpointercancel=board.onlostpointercapture=ev=>{if(held===ev.pointerId)fail('Stroke interrupted. Try again.')};
+window.onblur=()=>fail('Stroke paused. Start again.');
+$('#hint').onclick=()=>{
+ if(mode==='won'){loadLevel(idx);return}
+ if(mode==='lost')loadLevel(idx);
+ hints=true;at=hintStart();light(at);guide();tell('Start on the teal dot. Follow the dashes.','good')
+};
+$('#action').onclick=()=>{if(mode==='won'&&outcome<0)results();else loadLevel(mode==='won'?outcome:idx)};
+function popup(title,body,label,fn){
+ $('#content').innerHTML='<div class="tiny">NexusMind / 01</div><h2 id="modalTitle">'+title+'</h2>'+body+'<button class="dialogBtn primary">'+label+'</button>';
+ $('.dialogBtn').onclick=()=>{modal.close();if(fn)fn()};modal.showModal()
+}
+$('.x').onclick=()=>modal.close();
+$('#help').onclick=()=>popup('How to play','<ol><li>Press a blue dot and drag along a white line to the next dot.</li><li>Trace every line once without lifting. You can cross a dot again, but never repeat a line.</li><li>Movement locks onto nearby lines. At a junction, steer towards the next line.</li></ol><p>Only white lines count. The steam is decoration. Use Hint for a guided route.</p>','Got it');
+$('#suggest').onclick=()=>popup('What should we draw?','<p>Send your idea to NexusMind on a social channel below. A shape, a landmark or a few lines on a napkin will do.</p><div class="social">'+links+'</div>','Back to the game');
+function results(){
+ popup('All three solved!','<p>Your fastest times on this device</p>'+scenes.map((s,i)=>'<div class="result"><span>'+s.title+s.extra+'</span><i>'+(best[i]/1000).toFixed(2)+' s</i></div>').join('')+'<p style="margin-top:18px">What should we turn into a game next? Send NexusMind your idea.</p><div class="social">'+links+'</div>','Play again',()=>loadLevel(0))
+}
+loadLevel(0);
+</script></body></html>
+
